@@ -198,6 +198,7 @@ a { color: inherit; }
 .crumb a { color: var(--ink-2); text-underline-offset: .2em; }
 .crumb a:hover { color: var(--ink); }
 .case-title { font-size: clamp(3.4rem, 11vw, 9.5rem); margin-top: 1rem; margin-left: -.03em; }
+.case-sub { font-size: 1rem; font-weight: 600; color: color-mix(in srgb, var(--on-p) 80%, transparent); margin-top: .7rem; }
 .case-lede { margin-top: 1.6rem; font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.28; max-width: 30ch; font-weight: 500; }
 
 .sheet { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.2rem 2rem; margin-top: clamp(2.2rem, 4vw, 3.2rem); padding: 1.3rem 0 1.4rem; border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--rule); }
@@ -467,3 +468,44 @@ article .figure-n { color: var(--p); }
 .cta-links a:last-child { box-shadow: inset 0 0 0 1.5px var(--ink); }
 .cta + .next { margin-top: 3rem; }
 .feat-demo { margin-top: 1.4rem; display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; color: var(--ink-2); font-size: .95rem; }
+
+/* ---------- Sommaire d'ancres (pages projet longues) ---------- */
+.subnav { display: flex; flex-wrap: wrap; gap: .6rem 1rem; list-style: none; padding: 0; margin-top: 1.8rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.subnav a { font-size: .92rem; font-weight: 600; color: var(--ink-2); text-decoration: none; padding: .45rem 1rem; border: 1px solid var(--rule); border-radius: 999px; transition: color .2s, border-color .2s; }
+.subnav a:hover, .subnav a:focus-visible { color: var(--ink); border-color: var(--ink); }
+
+/* ---------- Pastilles de statut ---------- */
+.badge { display: inline-flex; align-items: center; gap: .4rem; font-size: .76rem; font-weight: 700; letter-spacing: .02em; padding: .28rem .75rem; border-radius: 999px; background: var(--rule); color: var(--ink-2); white-space: nowrap; }
+.badge::before { content: ""; width: .4rem; height: .4rem; border-radius: 50%; background: currentColor; flex-shrink: 0; }
+.badge.s-online { background: color-mix(in srgb, #1F6B4A 16%, transparent); color: #1F6B4A; }
+.badge.s-diffuse { background: color-mix(in srgb, #153F6E 16%, transparent); color: #153F6E; }
+.badge.s-done { background: color-mix(in srgb, var(--ink-2) 16%, transparent); color: var(--ink-2); }
+.badge.s-wip { background: color-mix(in srgb, #A94F1B 16%, transparent); color: #A94F1B; }
+:root[data-theme="dark"] .badge.s-online { color: #46B788; }
+:root[data-theme="dark"] .badge.s-diffuse { color: #6F9FDE; }
+:root[data-theme="dark"] .badge.s-wip { color: #D98654; }
+
+/* ---------- Tags de compétences / stack ---------- */
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0; margin-top: 1rem; }
+.tags li { font-size: .82rem; color: var(--ink-2); border: 1px solid var(--rule); border-radius: 999px; padding: .3rem .8rem; }
+
+/* ---------- Cartes de réalisations ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.3rem; margin-top: 1.6rem; }
+.card { border: 1px solid var(--rule); border-radius: .9rem; padding: 1.4rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: .5rem; }
+.card-head { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .9rem; }
+.card-head h4 { font-size: 1.05rem; font-weight: 700; font-stretch: 86%; line-height: 1.3; }
+.card .lede { color: var(--ink-2); font-size: .97rem; }
+.card details { margin-top: .5rem; border-top: 1px solid var(--rule); padding-top: .7rem; }
+.card summary { cursor: pointer; font-size: .9rem; font-weight: 600; color: var(--ink); list-style: none; display: flex; align-items: center; gap: .5rem; }
+.card summary::marker, .card summary::-webkit-details-marker { display: none; }
+.card summary::after { content: "Détails +"; margin-left: auto; color: var(--ink-2); font-weight: 400; font-size: .85rem; }
+.card details[open] summary::after { content: "Réduire –"; }
+.card .detail-body { padding-top: .8rem; font-size: .95rem; color: var(--ink); }
+.card .detail-body ul { padding-left: 1.1rem; margin: .4rem 0; display: grid; gap: .3rem; }
+.card .mini-shot { margin-top: .6rem; }
+.card .mini-shot button { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+.card .mini-shot img { width: 100%; border-radius: .5rem; display: block; }
+
+/* ---------- Mini-galerie : une vignette visible, le reste accessible par la visionneuse ---------- */
+.gallery.mini { columns: 1; }
+.gallery.mini figure[hidden] { display: none; }

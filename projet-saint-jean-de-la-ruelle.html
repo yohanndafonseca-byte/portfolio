@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ville de Saint-Jean-de-la-Ruelle, Yohann Da Fonseca</title>
-<meta name="description" content="Rendre l'information RH lisible et accessible pour les 340 agents d'une ville.">
+<meta name="description" content="Pôle RH d'une ville de 340 agents : deux applications web, deux campagnes diffusées à tous les agents, et 15+ livrables de communication interne.">
 <meta property="og:title" content="Ville de Saint-Jean-de-la-Ruelle, Yohann Da Fonseca">
-<meta property="og:description" content="Rendre l'information RH lisible et accessible pour les 340 agents d'une ville.">
+<meta property="og:description" content="Pôle RH d'une ville de 340 agents : deux applications web, deux campagnes diffusées à tous les agents, et 15+ livrables de communication interne.">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://yohann-dafonseca.vercel.app/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -43,72 +43,225 @@
     <div class="band-text">
       <p class="crumb"><a href="index.html#projets">Tous les projets</a></p>
       <h1 class="case-title voice">Ville de Saint-Jean-de-la-Ruelle</h1>
-      <p class="case-lede">Rendre l’information RH lisible et accessible pour les 340 agents d’une ville.</p>
-      <p class="band-links"><a href="demo-recrutement/recrutement.html" target="_blank" rel="noopener">Tester la plateforme de recrutement</a></p>
+      <p class="case-sub">Pôle Ressources Humaines · Juillet – décembre 2026</p>
+      <p class="case-lede">Arrivé en renfort saisonnier au Pôle RH d’une collectivité de ~340 agents, j’y ai été gardé ensuite. J’ai mêlé gestion RH, communication interne et projets numériques : des imports Inser à la conception d’applications web complètes, en passant par des campagnes d’information diffusées à tous les agents.</p>
     </div>
-    
   </div>
 </header>
 <article class="wrap" style="--p:#1F6B4A">
-  <dl class="sheet"><div><dt>Cadre</dt><dd>Renfort puis CDD, depuis juillet 2026</dd></div><div><dt>Structure</dt><dd>Pôle Ressources humaines, Ville de Saint-Jean-de-la-Ruelle (agglomération d’Orléans)</dd></div><div><dt>Poste</dt><dd>Assistant RH</dd></div><div><dt>Année</dt><dd>2026</dd></div></dl>
-  <div class="figures"><div><span class="figure-n voice">340</span><span class="figure-l">agents concernés par les supports</span></div><div><span class="figure-n voice">6</span><span class="figure-l">mois au Pôle RH</span></div><div><span class="figure-n voice">2</span><span class="figure-l">plateformes métier conçues et mises en ligne</span></div><div><span class="figure-n voice">2</span><span class="figure-l">logiciels RH au quotidien : Ciril et Inser</span></div></div>
-  
-<section class="part">
-  <h2>La situation</h2>
+  <dl class="sheet">
+    <div><dt>Période</dt><dd>Depuis le 20 juillet 2026 (renfort saisonnier, puis 3 semaines en poste / 1 semaine école), contrat jusqu’au 31/12/2026</dd></div>
+    <div><dt>Service</dt><dd>Direction des Ressources Humaines, Pôle RH</dd></div>
+    <div><dt>Outils</dt><dd><ul class="tags"><li>Ciril</li><li>Inser</li><li>Excel avancé</li><li>Google Forms</li><li>Apps Script</li><li>Joomla</li><li>Next.js</li><li>Vercel</li><li>Turso</li><li>IA générative</li></ul></dd></div>
+  </dl>
+  <div class="figures">
+    <div><span class="figure-n voice">~340</span><span class="figure-l">agents concernés</span></div>
+    <div><span class="figure-n voice">2</span><span class="figure-l">applications web développées de A à Z, en ligne</span></div>
+    <div><span class="figure-n voice">2</span><span class="figure-l">campagnes d’information diffusées à tous les agents</span></div>
+    <div><span class="figure-n voice">15+</span><span class="figure-l">livrables RH et communication</span></div>
+  </div>
+
+  <nav class="subnav" aria-label="Sections de la page">
+    <a href="#numerique">Projets numériques</a>
+    <a href="#communication">Communication interne</a>
+    <a href="#gestion">Gestion RH</a>
+  </nav>
+
+<section class="part" id="numerique">
+  <h2>Projets numériques</h2>
   <div class="part-body">
-    <p class="lead">Dans une collectivité, l’information RH est dense, réglementaire et souvent dispersée : statut, rémunération, formation, action sociale. Elle circule par des documents longs, des tableaux Excel et des mails.</p>
-    <p>Mon poste était un poste RH. Mais une grande partie de ce que j’y ai produit relève de la communication interne : faire en sorte qu’un nouvel agent comprenne ses droits, qu’un manager trouve sa formation, que le service RH passe moins de temps à répondre aux mêmes questions.</p>
+
+    <div class="step">
+      <h3>Plateforme de recrutement pour la Ville</h3>
+      <p class="badge s-online">En ligne</p>
+      <p>Une plateforme de recrutement complète pour la Ville, conçue et développée seule, de A à Z. Les candidatures arrivaient par courrier et par mail, puis étaient saisies à la main dans des tableaux.</p>
+      <p><strong>Côté candidats</strong> : liste des offres, page de chaque offre, formulaire de candidature avec dépôt de documents (CV, lettre…). <strong>Côté RH</strong> : espace d’administration sécurisé, suivi des statuts de candidature, export, génération de dossiers PDF et ZIP, synchronisation automatique avec Google Sheets. RGPD intégré : purge automatique des données après la durée de conservation.</p>
+      <p>Présentation du projet à la DRH, à la DSI et à la Direction générale adjointe, avec un support de 18 slides : constat, parcours candidat, espace RH, workflow, RGPD, architecture et sécurité, passage en production.</p>
+      <div class="gallery wide">
+        <figure><button type="button" data-zoom aria-label="Agrandir : Constat et objectifs du projet"><img src="assets/sjrrh-recrutement-01.webp" alt="Diapositive de titre du support présenté à la DRH et à la DSI" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Diapositive de titre, support présenté à la DRH et à la DSI.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : Parcours candidat"><img src="assets/sjrrh-recrutement-02.webp" alt="Diapositive : le constat, un processus de recrutement encore largement manuel" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Le constat : un processus de recrutement encore largement manuel.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : Espace RH"><img src="assets/sjrrh-recrutement-03.webp" alt="Diapositive : la solution, un espace candidat et un espace RH intégrés" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>La solution : un espace candidat et un espace RH intégrés.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : Workflow des candidatures"><img src="assets/sjrrh-recrutement-04.webp" alt="Diapositive : le workflow des candidatures, de la réception au recrutement" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Le workflow des candidatures, de la réception au recrutement.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : RGPD, architecture et sécurité"><img src="assets/sjrrh-recrutement-05.webp" alt="Diapositive : ce que la plateforme automatise, avant et après" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Ce que la plateforme automatise, avant et après.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : Passage en production"><img src="assets/sjrrh-recrutement-06.webp" alt="Diapositive : architecture et sécurité de la plateforme" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Architecture et sécurité de la plateforme.</figcaption></figure>
+      </div>
+      <p class="phones-note">Livrée et en ligne. Présentée à la DRH, à la DSI et à la DGA le 16 octobre 2026. Mise en service à l’étude. Stack : Next.js, base Turso, hébergement Vercel, Google Apps Script.</p>
+      <p><a class="text-link" href="demo-recrutement/recrutement.html" target="_blank" rel="noopener">Tester la démo : espace candidat et espace RH</a></p>
+      <ul class="tags"><li>Gestion de projet de bout en bout</li><li>Analyse du besoin métier</li><li>Développement assisté par IA</li><li>UX</li><li>RGPD</li><li>Présentation à la direction</li></ul>
+    </div>
+
+    <div class="step">
+      <h3>Plateforme des entretiens professionnels</h3>
+      <p class="badge s-online">En ligne</p>
+      <p>Refonte complète de la campagne annuelle des entretiens professionnels, qui dépendait entièrement d’Inser : campagnes annuelles gérées dans l’outil, circuit de visas simplifié pour les responsables et les agents, indicateurs clés pour piloter l’avancement de la campagne. En parallèle, optimisation du workflow actuel de traitement des entretiens dans Inser.</p>
+      <div class="pending">Emplacement prévu pour des captures de la plateforme (connexion, tableau de bord).</div>
+      <p class="phones-note">Prototype fonctionnel, livré et en ligne. Application web, hébergement Vercel.</p>
+      <p><a class="text-link" href="https://entretiens-sjr.vercel.app/connexion" target="_blank" rel="noopener">Voir la plateforme</a></p>
+      <ul class="tags"><li>Refonte de process RH</li><li>Conception fonctionnelle</li><li>Développement web</li><li>Pilotage par indicateurs</li></ul>
+    </div>
+
+    <div class="step">
+      <h3>Parcours de formations managériales</h3>
+      <p class="badge s-done">Livré</p>
+      <p>Un outil pour que les managers s’inscrivent eux-mêmes aux formations, avec gestion automatique des places : les inscriptions étaient gérées sur un tableau Excel, sans suivi du remplissage des sessions.</p>
+      <div class="pending">Emplacement prévu pour le prototype et la brochure.</div>
+      <div class="card" style="margin-top:1rem">
+        <details>
+          <summary>Ce que j’ai fait</summary>
+          <div class="detail-body">
+            <ul>
+              <li>Cahier des charges (Word)</li>
+              <li>6 maquettes d’écran et design system (accueil, choix de formation, choix de session, formulaire, confirmation, tableau de bord RH)</li>
+              <li>Prototype fonctionnel : espace manager et tableau de bord RH (recherche, filtres, modification, désinscription, export CSV)</li>
+              <li>Mise en production sur Google Forms et Sheets, avec un script Apps Script qui ferme automatiquement une session dès qu’elle atteint 18 inscrits</li>
+              <li>Catalogue de 2 formations obligatoires et 4 facultatives, toutes leurs sessions</li>
+              <li>Brochure imprimable (PowerPoint A4, 2 pages) pour remplacer l’ancien tableau Excel</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+      <ul class="tags"><li>UX/UI</li><li>Design system</li><li>Automatisation</li><li>Conception print</li></ul>
+    </div>
+
+    <div class="step">
+      <h3>Refonte de l’intranet</h3>
+      <p class="badge s-wip">En cours</p>
+      <p>Reprise du chantier de l’intranet : fonctionnement, fonctionnalités et design plus moderne, tout en restant simple pour tous les agents.</p>
+    </div>
+
   </div>
 </section>
-<section class="part">
-  <h2>Ce que j’ai fait</h2>
+
+<section class="part" id="communication">
+  <h2>Communication interne RH</h2>
   <div class="part-body">
+
     <div class="step">
-      <h3>Le quotidien d’un Pôle RH</h3>
-      <p>Recrutement (tri des CV, CV-thèque, réponses aux candidats, forum de l’emploi), formation (saisie et suivi des actions, dossiers administratifs), suivi des visites médicales, mise à jour et classement des dossiers agents, courriers administratifs.</p>
-      <p>Sur le logiciel Inser, j’ai pris en charge l’import annuel des propositions d’avancement et refondu le traitement des entretiens professionnels (export, renommage, classement, réintégration) pour supprimer les manipulations répétitives.</p>
+      <h3>Campagne Prévoyance 2027</h3>
+      <p class="badge s-diffuse">Diffusé à tous les agents</p>
+      <p>Au 1er janvier 2027, la prévoyance devient obligatoire pour tous les agents (réforme de la protection sociale complémentaire). La Ville et le CCAS adhèrent au contrat collectif du CDG 45. Il fallait informer tous les agents, répondre à leurs questions et traiter les dispenses avant une date limite unique.</p>
+      <div class="gallery wide">
+        <figure><button type="button" data-zoom aria-label="Agrandir : Affiche récapitulative Prévoyance 2027"><img src="assets/sjrrh-prevoyance-affiche.webp" alt="Affiche récapitulative de la campagne Prévoyance 2027" width="1655" height="2339" loading="lazy" decoding="async"></button><figcaption>Affiche récapitulative, jointe au mail et affichée dans les services.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : Article intranet Prévoyance 2027"><img src="assets/sjrrh-prevoyance-intranet.webp" alt="Article intranet Joomla sur la campagne Prévoyance 2027" width="900" height="1720" loading="lazy" decoding="async"></button><figcaption>Article sur l’intranet (Joomla) : chiffres clés, étapes, affiche intégrée.</figcaption></figure>
+        <figure><button type="button" data-zoom aria-label="Agrandir : Calculette de cotisation Excel"><img src="assets/sjrrh-prevoyance-calculette.webp" alt="Calculette Excel de la cotisation prévoyance" width="1005" height="695" loading="lazy" decoding="async"></button><figcaption>Calculette Excel de la cotisation, à partir de l’indice, de la NBI et des primes.</figcaption></figure>
+      </div>
+      <p class="phones-note">Coordonnées professionnelles floutées sur les visuels (elles cessent d’être valides après décembre 2026).</p>
+      <div class="card" style="margin-top:1rem">
+        <details>
+          <summary>Ce que j’ai fait</summary>
+          <div class="detail-body">
+            <ul>
+              <li>Mail à tous les agents et affiche récapitulative : un sujet réglementaire complexe rendu en un message simple (adhésion automatique, 90 % du salaire net maintenu, options, dispenses, date limite)</li>
+              <li>Article sur l’intranet avec chiffres clés, étapes et lien vers la présentation du CDG 45</li>
+              <li>FAQ interne RH : fiche réflexe des 10 réponses clés, construite à partir des sources officielles et des échanges avec le CDG 45</li>
+              <li>Calculette Excel donnant la cotisation exacte de l’agent, socle et options</li>
+              <li>Suivi des demandes : tableau des estimations, dispenses, justificatifs et transmissions au gestionnaire, avec des compteurs automatiques</li>
+              <li>Pilotage : planning des actions, circuit de validation jusqu’à la diffusion, questions posées au CDG 45 et répercussion des réponses sur les supports</li>
+              <li>Référent agents nommé sur tous les supports pour les rendez-vous individuels et les estimations</li>
+            </ul>
+          </div>
+        </details>
+      </div>
+      <ul class="tags"><li>Communication institutionnelle</li><li>Vulgarisation réglementaire</li><li>Gestion de projet</li><li>Relation partenaire extérieur</li><li>Excel avancé</li><li>Conseil aux agents</li></ul>
     </div>
-    <div class="step">
-      <h3>Le support du temps d’échange RH</h3>
-      <p>Chaque nouvel agent passe par un temps d’échange avec les RH : fondamentaux statutaires, lecture du bulletin de salaire, régime indemnitaire, prévention, formation, action sociale. J’ai refondu entièrement le support de présentation : une identité graphique cohérente, aucun pavé de texte, une structure pensée pour accueillir plus tard un module prévention et sécurité sans tout refaire.</p>
-      <p>Le support sert à échanger, pas à faire cours. Chaque diapositive devait donc tenir en une idée.</p>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-head"><h4>Élections professionnelles</h4><span class="badge s-diffuse">Diffusé à tous les agents</span></div>
+        <p class="lede">Affiche A4 pédagogique sur les deux scrutins de décembre 2026 : vote électronique pour les instances du Centre de Gestion, vote à l’urne pour l’instance locale. Glissée dans les bulletins de paie de tous les agents.</p>
+        <div class="mini-shot"><button type="button" data-zoom aria-label="Agrandir : Affiche élections professionnelles"><img src="assets/sjrrh-elections-affiche.webp" alt="Affiche pédagogique sur les élections professionnelles" width="1123" height="1590" loading="lazy" decoding="async"></button></div>
+        <ul class="tags"><li>Vulgarisation</li><li>Design print</li><li>Identité institutionnelle</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h4>Temps d’échange RH</h4><span class="badge s-done">Livré</span></div>
+        <p class="lede">Refonte complète (17 slides) de la présentation animée par les RH pour les nouveaux agents : statut, droits et obligations, bulletin de salaire, prévention, formation, action sociale. Moderne, épurée, pensée pour accueillir de futurs modules.</p>
+        <div class="gallery mini">
+          <figure><button type="button" data-zoom aria-label="Agrandir : Support Temps d'échange RH, page 1"><img src="assets/sjrrh-integration-01.webp" alt="Page de titre du support Temps d'échange RH" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Page de titre du support Temps d’échange RH.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : le déroulé"><img src="assets/sjrrh-integration-02.webp" alt="Le déroulé de l'échange, en 6 thèmes" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Le déroulé de l’échange, en 6 thèmes.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : les droits des fonctionnaires"><img src="assets/sjrrh-integration-03.webp" alt="Les droits des fonctionnaires" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Les droits des fonctionnaires.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : le régime indemnitaire"><img src="assets/sjrrh-integration-04.webp" alt="Le régime indemnitaire (RIFSEEP)" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Le régime indemnitaire (RIFSEEP).</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : les formations"><img src="assets/sjrrh-integration-05.webp" alt="Les formations d'intégration et de professionnalisation" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Les formations d’intégration et de professionnalisation.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : les prestations à venir"><img src="assets/sjrrh-integration-06.webp" alt="Les prestations d'action sociale à venir" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Les prestations d’action sociale à venir.</figcaption></figure>
+        </div>
+        <ul class="tags"><li>Design de présentation</li><li>Structuration de contenu</li><li>Identité visuelle</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h4>Livret d’accueil des agents</h4><span class="badge s-done">Livré</span></div>
+        <p class="lede">Refonte du livret d’accueil 2024-2025 (37 pages) en un livret A5 de 19 pages, en 9 rubriques plus simples et plus légères, avec une vraie rubrique santé et sécurité au travail. Page des élus pensée comme un modèle réutilisable d’une mandature à l’autre.</p>
+        <div class="gallery mini">
+          <figure><button type="button" data-zoom aria-label="Agrandir : couverture du livret"><img src="assets/sjrrh-livret-01.webp" alt="Couverture du livret d'accueil 2026-2027" width="1123" height="1590" loading="lazy" decoding="async"></button><figcaption>Couverture du livret d’accueil 2026-2027.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : le sommaire"><img src="assets/sjrrh-livret-02.webp" alt="Sommaire du livret, en 9 rubriques" width="1123" height="1590" loading="lazy" decoding="async"></button><figcaption>Le sommaire, en 9 rubriques.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : les statuts d'agent"><img src="assets/sjrrh-livret-03.webp" alt="Les statuts d'agent" width="1123" height="1590" loading="lazy" decoding="async"></button><figcaption>Les statuts d’agent.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : régime indemnitaire et primes"><img src="assets/sjrrh-livret-04.webp" alt="Régime indemnitaire et primes" width="1123" height="1590" loading="lazy" decoding="async"></button><figcaption>Régime indemnitaire et primes.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : la formation"><img src="assets/sjrrh-livret-05.webp" alt="La formation, obligatoire et facultative" width="1123" height="1590" loading="lazy" decoding="async"></button><figcaption>La formation, obligatoire et facultative.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : vos droits"><img src="assets/sjrrh-livret-06.webp" alt="Vos droits et obligations" width="1123" height="1590" loading="lazy" decoding="async"></button><figcaption>Vos droits et obligations.</figcaption></figure>
+        </div>
+        <ul class="tags"><li>Synthèse éditoriale</li><li>Mise en page print</li><li>Marque employeur</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h4>Plan d’actions Prévention, Santé et Sécurité au Travail</h4><span class="badge s-done">Livré</span></div>
+        <p class="lede">Support présenté à la Direction (juillet 2026) : la feuille de route HSST 2025-2027 de la Ville, 5 axes stratégiques, 48 actions, 83 % engagées ou réalisées, planning sur 3 ans. J’ai conçu ce support de présentation ; je ne pilote pas le plan lui-même.</p>
+        <div class="gallery mini">
+          <figure><button type="button" data-zoom aria-label="Agrandir : Plan PSST, slide 1"><img src="assets/sjrrh-psst-01.webp" alt="Page de titre du Plan PSST, présenté à la Direction" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Page de titre, support présenté à la Direction.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : les quatre objectifs"><img src="assets/sjrrh-psst-02.webp" alt="Les quatre objectifs directeurs du plan" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>Les quatre objectifs directeurs du plan.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : la logique du plan"><img src="assets/sjrrh-psst-03.webp" alt="La logique du plan, du besoin au résultat" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>La logique du plan, du besoin au résultat.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : l'avancement global"><img src="assets/sjrrh-psst-04.webp" alt="L'avancement global : 83% des actions lancées ou réalisées" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>L’avancement global : 83 % des actions lancées ou réalisées.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : l'avancement par axe"><img src="assets/sjrrh-psst-05.webp" alt="L'avancement par axe stratégique" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>L’avancement par axe stratégique.</figcaption></figure>
+          <figure hidden><button type="button" data-zoom aria-label="Agrandir : la feuille de route"><img src="assets/sjrrh-psst-06.webp" alt="La feuille de route sur trois ans" width="1600" height="900" loading="lazy" decoding="async"></button><figcaption>La feuille de route sur trois ans.</figcaption></figure>
+        </div>
+        <ul class="tags"><li>Synthèse stratégique</li><li>Data visualisation</li><li>Présentation à la direction</li></ul>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h4>Flyer CNAS « Rentrée scolaire »</h4><span class="badge s-done">Livré</span></div>
+        <p class="lede">Flyer d’information sur la prestation Rentrée scolaire du CNAS (action sociale) : qui peut en bénéficier, montants, délais pour la demander.</p>
+        <div class="mini-shot"><button type="button" data-zoom aria-label="Agrandir : Flyer CNAS Rentrée scolaire"><img src="assets/sjrrh-cnas-flyer.webp" alt="Flyer CNAS Rentrée scolaire 2026" width="1123" height="1590" loading="lazy" decoding="async"></button></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h4>Organigramme détaillé de la DRH</h4><span class="badge s-done">Livré</span></div>
+        <p class="lede">Organigramme de la Direction des RH sur 2 pages : la structure, puis le métier de chacun (« qui fait quoi »).</p>
+      </div>
+
     </div>
-    <div class="step">
-      <h3>Le livret d’accueil des agents</h3>
-      <p>Le livret existant faisait 37 pages. J’en ai repris le contenu pour un nouveau livret au format A5, dans la même identité que le support d’intégration, avec une vraie rubrique santé et sécurité au travail. La page des élus est pensée comme un gabarit, pour être mise à jour à chaque mandature sans refaire la maquette.</p>
-    </div>
-    <div class="step">
-      <h3>Le parcours d’inscription aux formations managériales</h3>
-      <p>Les inscriptions aux formations des managers passaient par un tableau Excel. J’ai d’abord rédigé un cahier des charges et conçu un prototype d’application (espace manager, tableau de bord RH). Puis j’ai mis en place une solution immédiatement utilisable : un formulaire relié à un tableur, avec une automatisation qui retire une session dès qu’elle est complète.</p>
-      <p>Deux formations obligatoires, quatre facultatives, une règle simple : premier arrivé, premier servi, et aucune session pleine ne reste sélectionnable.</p>
-    </div>
-    <div class="step">
-      <h3>La brochure du plan de formation</h3>
-      <p>Pour remplacer le tableau envoyé aux managers : une brochure de deux pages, diffusable en PDF, par mail et sur l’intranet. Les formations obligatoires d’abord, les complémentaires ensuite, et un accès direct à l’inscription.</p>
-    </div>
-    <div class="step">
-      <h3>Une plateforme de recrutement pour la Ville</h3>
-      <p>J’ai conçu et mis en ligne une plateforme de recrutement complète : un espace candidat pour chercher une offre et postuler en ligne sans créer de compte, et un espace RH pour publier les offres, suivre chaque candidature et exporter les données.</p>
-      <p>La logique métier vient du terrain. Une offre disparaît d’elle-même à sa date limite ou quand tous ses postes sont pourvus. Une candidature « retenue » n’est pas encore un recrutement : seul le passage à « recruté » décompte un poste. Chaque changement de statut est horodaté et déclenche le message adapté au candidat.</p>
-      <div class="gallery wide"><figure><button type="button" data-zoom aria-label="Agrandir : Espace candidat : liste des offres"><img src="assets/sjr-offres.webp" alt="Espace candidat : liste des offres" width="1440" height="900" loading="lazy" decoding="async"></button><figcaption>Espace candidat : les offres ouvertes, avec les postes restants.</figcaption></figure><figure><button type="button" data-zoom aria-label="Agrandir : Formulaire de candidature en trois étapes"><img src="assets/sjr-postuler.webp" alt="Formulaire de candidature en trois étapes" width="1440" height="900" loading="lazy" decoding="async"></button><figcaption>Candidater en trois étapes, sans compte.</figcaption></figure><figure><button type="button" data-zoom aria-label="Agrandir : Tableau de bord RH"><img src="assets/sjr-tableau-de-bord.webp" alt="Tableau de bord RH" width="1440" height="900" loading="lazy" decoding="async"></button><figcaption>Espace RH : le tableau de bord.</figcaption></figure><figure><button type="button" data-zoom aria-label="Agrandir : Fiche candidature avec historique"><img src="assets/sjr-fiche-candidature.webp" alt="Fiche candidature avec historique" width="1440" height="900" loading="lazy" decoding="async"></button><figcaption>Une candidature : statut, pièces, historique.</figcaption></figure></div>
-      <p class="phones-note">Prototype fonctionnel en ligne, avec base de données, proposé au service. Il n’est pas encore adopté par la Ville. Données de démonstration fictives.</p>
-      <p><a class="text-link" href="demo-recrutement/recrutement.html" target="_blank" rel="noopener">Tester la démo : espace candidat et espace RH</a></p>
-      <p class="phones-note">La démo est une copie navigable, sans serveur. La version complète tourne en ligne avec sa base de données : enregistrement des candidatures, dépôt des pièces, e-mails, export.</p>
-    </div>
-    <div class="step">
-      <h3>Une plateforme pour les entretiens professionnels annuels</h3>
-      <p>Le traitement des entretiens professionnels passait par un circuit papier et des manipulations manuelles sur Inser. J’ai conçu une application qui suit chaque dossier d’agent de bout en bout : le N+1 fixe la date et rédige le compte rendu, puis un circuit de visas remonte la hiérarchie jusqu’au dernier signataire, avec un retour final à l’agent qui vaut notification.</p>
-      <p>Chaque étape relance automatiquement la bonne personne après quelques jours sans action. Le PDF généré respecte le modèle officiel de la Ville. Pour les agents sans poste informatique, un circuit papier parallèle regroupe tous leurs comptes rendus dans un seul PDF à faire signer, avant réintégration dans le circuit numérique. En fin de campagne, un export en un clic produit les PDF nommés et classés, prêts pour l’archivage et pour le plan de formation.</p>
-      <p class="phones-note">Prototype fonctionnel, construit sur Next.js, Drizzle ORM et une base Turso, avec génération de PDF conforme. Proposé au service, données de démonstration fictives.</p>
-    </div>
-    <div class="pending">Emplacement prévu pour la couverture du livret, deux diapositives du support RH, la brochure, et des visuels de la plateforme d’entretiens professionnels.</div>
   </div>
 </section>
-<section class="part">
-  <h2>Ce qui change</h2>
+
+<section class="part" id="gestion">
+  <h2>Gestion RH et administratif</h2>
   <div class="part-body">
-    <p>Les agents reçoivent une information plus courte et mieux hiérarchisée. Les managers s’inscrivent seuls, sans surréservation. Le service RH récupère des inscriptions centralisées au lieu de les consolider à la main.</p>
-    <p>C’est l’expérience où j’ai le plus travaillé pour des lecteurs qui n’ont rien demandé : un agent ne lit pas un livret d’accueil par plaisir. Tout le travail consiste à le lui rendre facile.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="card-head"><h4>Imports de données dans Inser</h4></div>
+        <p class="lede">Préparation et import des fichiers annuels dans le logiciel RH : propositions d’avancement (échelons et grades), évaluateurs et acteurs du workflow des entretiens professionnels, base agents 2027.</p>
+        <ul class="tags"><li>Fiabilité des données</li><li>Excel</li><li>Logiciel RH</li></ul>
+      </div>
+      <div class="card">
+        <div class="card-head"><h4>Lignes directrices de gestion (LDG)</h4></div>
+        <p class="lede">Révision du document des lignes directrices de gestion de la Ville et du CCAS, dont l’intégration de l’égalité femmes-hommes dans la stratégie pluriannuelle de pilotage des RH.</p>
+        <ul class="tags"><li>Rédaction administrative</li><li>Cadre réglementaire FPT</li></ul>
+      </div>
+      <div class="card">
+        <div class="card-head"><h4>Traitement des candidatures</h4></div>
+        <p class="lede">Tri et saisie en continu des candidatures reçues dans 4 tableaux (apprentissage/alternance, animation, entretien/restauration, autres postes) et préparation des accusés de réception.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part">
+  <h2>Compétences développées</h2>
+  <div class="part-body">
+    <ul class="tags">
+      <li>Gestion de projet : du besoin à la livraison, circuits de validation, présentation à la direction</li>
+      <li>Communication interne : vulgarisation de sujets réglementaires, supports print et digitaux, intranet</li>
+      <li>Digital : développement web assisté par IA, automatisation, UX/UI</li>
+      <li>RH en collectivité : carrière, prévoyance, entretiens professionnels, recrutement, Ciril et Inser</li>
+    </ul>
   </div>
 </section>
 
